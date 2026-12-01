@@ -113,6 +113,9 @@ class TablaExamenes extends HTMLElement {
             const titulo = document.createElement("td");
             titulo.textContent = examen.titulo;
 
+            const creditos = document.createElement("td")
+            creditos.textContent = examen.creditos;
+
             const tiempo = document.createElement("td");
             tiempo.textContent = examen.tiempo + " minutos";
 

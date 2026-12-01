@@ -24,19 +24,25 @@
                 <input type="hidden" id="examenId">
 
                 <label for="codigo">Código</label>
-                <input type="text" id="codigo" name="codigo" required>
+                <input type="text" id="codigo" name="codigo" materia="codigo" equired>
 
                 <label for="titulo">Título del examen</label>
-                <input type="text" id="titulo" name="titulo" required>
+                <input type="text" id="titulo" name="titulo" materia="titulo" required>
 
                 <label for="tiempo">Tiempo (minutos)</label>
-                <input type="number" id="tiempo" name="tiempo" min="1" required>
+                <input type="number" id="tiempo" name="tiempo" materia="tiempo" min="1" required>
 
                 <label for="porcentaje">Porcentaje de aprobación</label>
                 <input type="number" id="porcentaje" name="porcentaje" min="0" max="100" required>
 
+                <label for="materia">Materia del examen</label>
+                <input type="text" id="materia" name="materia" min="0" max="100" required>
+
+                <label for="creditos">Creditos de examen</label>
+                <input type="number" id="creditos" name="creditos" materia="creditos" required>
+                
                 <label for="descripcion">Descripción del examen</label>
-                <textarea id="descripcion" name="descripcion" required></textarea>
+                <textarea id="descripcion" name="descripcion" materia="descripcion" required></textarea>
 
                 <button type="submit" id="botonGuardarExamen">Guardar examen</button>
                 <button type="button" id="botonCancelarExamen" class="boton-secundario" hidden>Cancelar edición</button>

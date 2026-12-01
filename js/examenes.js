@@ -9,7 +9,9 @@ const tituloExamenForm = document.getElementById("tituloFormularioExamen");
 const campoExamenId = document.getElementById("examenId");
 const campoCodigo = document.getElementById("codigo");
 const campoTitulo = document.getElementById("titulo");
+const campoMateria = document.getElementById("materia");
 const campoTiempo = document.getElementById("tiempo");
+const campoCreditos = document.getElementById("creditos");
 const campoPorcentaje = document.getElementById("porcentaje");
 const campoDescripcion = document.getElementById("descripcion");
 const botonGuardarExamen = document.getElementById("botonGuardarExamen");
@@ -76,6 +78,7 @@ function cargarExamenEnFormulario(id) {
     campoCodigo.value = examen.codigo;
     campoTitulo.value = examen.titulo;
     campoTiempo.value = examen.tiempo;
+    campoCreditos.value = examen.creditos;
     campoPorcentaje.value = examen.porcentajeAprobacion;
     campoDescripcion.value = examen.descripcion;
 
@@ -97,6 +100,7 @@ function guardarExamen(evento) {
 
     const codigo = campoCodigo.value.trim();
     const titulo = campoTitulo.value.trim();
+    const creditos = campoCreditos.value.trim();
     const tiempo = Number(campoTiempo.value);
     const porcentaje = Number(campoPorcentaje.value);
     const descripcion = campoDescripcion.value.trim();
@@ -132,6 +136,7 @@ function guardarExamen(evento) {
             id: "EX" + Date.now(),
             codigo: codigo,
             titulo: titulo,
+            creditos: creditos,
             tiempo: tiempo,
             porcentajeAprobacion: porcentaje,
             descripcion: descripcion,
@@ -147,6 +152,7 @@ function guardarExamen(evento) {
 
         examenGuardado.codigo = codigo;
         examenGuardado.titulo = titulo;
+        examenGuardado.creditos = creditos;
         examenGuardado.tiempo = tiempo;
         examenGuardado.porcentajeAprobacion = porcentaje;
         examenGuardado.descripcion = descripcion;
